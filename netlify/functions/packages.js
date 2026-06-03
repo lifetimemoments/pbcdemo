@@ -1,0 +1,30 @@
+const { createClient } = require('@libsql/client');
+
+const client = createClient({
+  url: process.env.TURSO_DB_URL,
+  authToken: process.env.TURSO_DB_AUTH_TOKEN
+});
+
+exports.handler = async (event) => {
+  try {
+    const result = await client.execute('SELECT * FROM packages ORDER BY id');
+    
+    return {
+      statusCode: 200,
+      headers: {
+        'Content-Type': 'application/json',
+        'Access-Control-Allow-Origin': '*'
+      },
+      body: JSON.stringify(result.rows)
+    };
+  } catch (error) {
+    return {
+      statusCode: 500,
+      headers: {
+        'Content-Type': 'application/json',
+        'Access-Control-Allow-Origin': '*'
+      },
+      body: JSON.stringify({ error: 'Failed to fetch packages' })
+    };
+  }
+};

@@ -1,0 +1,5 @@
+{
+  "name": "Paul's Bouncy Castles CMS",
+  "description": "An advanced, fun, and bouncy website for a castle hire business. It features a beautiful, playful design and includes an advanced CMS dashboard to manage hireable items. This is a frontend-only application with mocked data, designed to be visually and functionally compatible for integration with a backend like Wix Studio.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,21 @@
+{
+	"siteId": "3225a101-1a6c-4444-b264-d09d76e426e3",
+	"geolocation": {
+		"data": {
+			"city": "Worthing",
+			"country": {
+				"code": "GB",
+				"name": "United Kingdom"
+			},
+			"subdivision": {
+				"code": "ENG",
+				"name": "England"
+			},
+			"timezone": "Europe/London",
+			"latitude": 50.8483,
+			"longitude": -0.4472,
+			"postalCode": "BN13"
+		},
+		"timestamp": 1780443140253
+	}
+}
